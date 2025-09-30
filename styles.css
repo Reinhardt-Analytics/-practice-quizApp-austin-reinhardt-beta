@@ -1,0 +1,114 @@
+/* =========================================================
+   EconoQuest Style Guide
+   Brand: EconoQuest
+   Tagline: "Master money, one question at a time."
+   Palette:
+     --blue-900: #1E3A8A (Primary: trust/stability)
+     --gold-400: #FBBF24 (Secondary: value/attention)
+     --green-500: #22C55E (Accent: success/growth)
+     --slate-900: #0f172a (Text dark)
+     --slate-600: #475569 (Text muted)
+     --bg: #F9FAFB       (Background)
+   Typography:
+     Headings: Poppins, sans-serif
+     Body:     Roboto, system-ui, sans-serif
+   ========================================================= */
+
+:root{
+  --blue-900:#1E3A8A;
+  --gold-400:#FBBF24;
+  --green-500:#22C55E;
+  --slate-900:#0f172a;
+  --slate-600:#475569;
+  --bg:#F9FAFB;
+
+  --radius:.9rem;
+  --shadow:0 6px 22px rgba(2,6,23,.08);
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  font: 16px/1.5 Roboto, system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+  color:var(--slate-900);
+  background:var(--bg);
+}
+
+/* Header / Brand */
+.header{
+  background:linear-gradient(90deg, var(--blue-900), #2341a0);
+  color:#fff;
+  padding:1.25rem 1rem;
+}
+.brand{ display:flex; align-items:center; gap:.75rem; max-width:960px; margin:0 auto; }
+.brand-mark{
+  inline-size:2.75rem; block-size:2.75rem;
+  display:grid; place-items:center;
+  background:var(--gold-400); color:var(--blue-900);
+  font-weight:900; border-radius:50%;
+  box-shadow: var(--shadow);
+}
+.brand-name{
+  margin:0; letter-spacing:.3px;
+  font: 700 1.5rem/1.2 "Poppins", Roboto, system-ui, sans-serif;
+}
+.brand-tagline{ margin:.1rem 0 0; opacity:.9 }
+
+/* Layout */
+.container{ max-width:960px; margin:2rem auto; padding:0 1rem; }
+.card{
+  background:#fff; border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:1.25rem 1.25rem 1rem;
+}
+.question{ margin-top:0; font:700 1.25rem/1.3 "Poppins", Roboto, sans-serif; }
+
+/* Progress bar */
+.progress{ height:.6rem; background:#e5e7eb; border-radius:999px; overflow:hidden; }
+.progress-bar{ height:100%; background:var(--green-500); transition:width .35s ease; }
+
+/* Options (custom radios) */
+.options{ border:0; padding:0; margin:1rem 0; }
+.option{
+  display:flex; align-items:flex-start; gap:.6rem;
+  border:1.5px solid #e2e8f0;
+  border-radius:.7rem; padding:.65rem .8rem; margin:.5rem 0;
+  background:#fff; cursor:pointer;
+}
+.option:hover{ border-color:#cbd5e1; }
+.option input[type="radio"]{
+  inline-size:1.15rem; block-size:1.15rem;
+  accent-color: var(--blue-900);
+  margin-top:.15rem;
+}
+.option-label{ font-weight:500; }
+
+/* Feedback & actions */
+.feedback{ min-height:1.25rem; color:var(--slate-600); margin:.25rem 0 .5rem; }
+.feedback--correct{ color: var(--green-500); font-weight:700; }
+.feedback--wrong{ color: #dc2626; font-weight:700; }
+
+.actions{ display:flex; gap:.75rem; }
+.btn{
+  background:var(--blue-900); color:#fff; border:none; border-radius:.6rem;
+  padding:.7rem 1rem; font-weight:700; cursor:pointer;
+  transition: transform .04s ease, box-shadow .2s ease, background .2s ease;
+}
+.btn:hover{ background:#2647b2; box-shadow:0 8px 18px rgba(30,58,138,.18); }
+.btn:disabled{ background:#94a3b8; cursor:not-allowed; box-shadow:none; }
+.btn.btn-secondary{ background:var(--gold-400); color:#1f2937; }
+.btn.btn-secondary:hover{ background:#f7b307; }
+
+/* Results */
+.results{ text-align:center; }
+.hidden{ display:none; }
+
+/* Footer */
+.footer{ max-width:960px; margin:2rem auto; padding:0 1rem 2rem; color:var(--slate-600); }
+
+/* Accessibility helpers */
+.visually-hidden{
+  position:absolute !important; inline-size:1px; block-size:1px;
+  margin:-1px; border:0; padding:0; white-space:nowrap; clip:rect(0 0 0 0); overflow:hidden;
+}

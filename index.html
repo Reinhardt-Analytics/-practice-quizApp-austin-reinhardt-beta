@@ -1,1 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EconoQuest — Finance & Economics Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">$</div>
+      <div>
+        <h1 class="brand-name">EconoQuest</h1>
+        <p class="brand-tagline">Master money, one question at a time.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Progress -->
+    <div class="progress" aria-label="Quiz progress">
+      <div id="progressBar" class="progress-bar" style="width:0%"></div>
+    </div>
+
+    <!-- Quiz Card -->
+    <section class="card" id="quizCard" aria-live="polite">
+      <h2 id="questionText" class="question">Question will appear here</h2>
+
+      <form id="quizForm">
+        <fieldset class="options" id="optionsFieldset">
+          <legend class="visually-hidden">Answer choices</legend>
+          <!-- Options injected here -->
+        </fieldset>
+
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+
+        <div class="actions">
+          <button type="button" id="nextBtn" class="btn" disabled>Next Question</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Results -->
+    <section id="results" class="results hidden" aria-live="polite">
+      <h2>Your Results</h2>
+      <p id="scoreText"></p>
+      <button id="restartBtn" class="btn btn-secondary">Restart Quiz</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© <span id="year"></span> EconoQuest. All rights reserved.</small>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
 
